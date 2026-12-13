@@ -1,0 +1,56 @@
+/* Shared appearance and controls for the saved SkillBridge theme. */
+.global-theme-toggle {
+    position: fixed;
+    right: 18px;
+    bottom: 18px;
+    z-index: 2000;
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    min-height: 44px;
+    padding: 0 15px;
+    border: 1px solid rgba(255,255,255,.18);
+    border-radius: 999px;
+    background: #082b2a;
+    color: #fff;
+    box-shadow: 0 8px 24px rgba(0,0,0,.24);
+    font: 600 13px "Poppins", sans-serif;
+    cursor: pointer;
+}
+.global-theme-toggle i { color: #f2cb4a; }
+
+html[data-theme="dark"] { color-scheme: dark; }
+html[data-theme="dark"] body:not(.home-page) {
+    background: #071827 !important;
+    color: #e6edf5 !important;
+}
+html[data-theme="dark"] body:not(.home-page) :is(h1,h2,h3,h4,h5,legend,label,strong,dt) { color: #edf3f8; }
+html[data-theme="dark"] body:not(.home-page) :is(p,small,.muted,.description,.intro p,.fineprint,.period,.features) { color: #b7c6d3; }
+html[data-theme="dark"] body:not(.home-page) :is(
+    .card,.panel,.form-card,.login-card,.dashboard-card,.provider-plan-choice,
+    .provider-plan-option,.provider-request-card,.profile-card,.booking-card,
+    .quote-card,.quote-empty,.customer-auth,.customer-stat,.customer-link,
+    .customer-activity,.plan,.notice,.review-card,.stat-card,.content-card
+) {
+    background-color: #10283b !important;
+    color: #e6edf5 !important;
+    border-color: #29465c !important;
+}
+html[data-theme="dark"] body:not(.home-page) :is(input,select,textarea) {
+    background-color: #0a2031 !important;
+    color: #edf3f8 !important;
+    border-color: #38566c !important;
+}
+html[data-theme="dark"] body:not(.home-page) input::placeholder,
+html[data-theme="dark"] body:not(.home-page) textarea::placeholder { color: #9aabba; }
+html[data-theme="dark"] body:not(.home-page) :is(table,th,td) { border-color: #29465c !important; }
+html[data-theme="dark"] body:not(.home-page) th { background: #17364e !important; color: #edf3f8 !important; }
+html[data-theme="dark"] body:not(.home-page) :is(.top,.site-header) { color: #fff; }
+html[data-theme="dark"] body:not(.home-page) :is(.dashboard-toolbar,#dashboardProfileForm) { color: #e6edf5; }
+html[data-theme="dark"] body:not(.home-page) :is(.dashboard-toolbar,.dashboard-status,.provider-requests-panel) { border-color: #29465c; }
+html[data-theme="dark"] body:not(.home-page) :is(.provider-request-card h3,.provider-requests-panel h2) { color: #edf3f8 !important; }
+html[data-theme="dark"] body:not(.home-page) :is(.provider-request-card p,.provider-requests-panel>p) { color: #b7c6d3 !important; }
+
+@media (max-width: 640px) {
+    .global-theme-toggle { right: 12px; bottom: 12px; min-height: 42px; padding: 0 13px; }
+}
