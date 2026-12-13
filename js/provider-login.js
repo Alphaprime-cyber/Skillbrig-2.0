@@ -119,7 +119,7 @@ loginForm?.addEventListener("submit", async function (event) {
         }
 
         message.textContent = "Login successful. Opening your dashboard...";
-        window.location.href = "provider-dashboard.html";
+        window.location.href = "dashboard.html";
     } catch (error) {
         console.error("Provider profile lookup error:", error);
         await signOut(auth).catch((signOutError) => console.error("Unable to clear failed login session:", signOutError));
